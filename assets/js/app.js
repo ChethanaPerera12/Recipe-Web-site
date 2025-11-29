@@ -255,7 +255,6 @@ function getIngredientsList(meal) {
 function formatInstructions(instructions) {
     if (!instructions) return 'No instructions available.';
     
-    // Add line breaks for better readability
     return instructions
         .split('\r\n')
         .filter(step => step.trim())

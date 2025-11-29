@@ -34,7 +34,6 @@ header p {
     opacity: 0.9;
 }
 
-/* Navigation Styles */
 .navbar {
     background: white;
     padding: 1.5rem 0;
@@ -134,7 +133,6 @@ main {
     100% { transform: rotate(360deg); }
 }
 
-/* Error Message Styles */
 .error {
     background: #fee;
     border: 1px solid #fcc;
@@ -145,7 +143,6 @@ main {
     margin: 2rem 0;
 }
 
-/* Meals Grid Styles */
 .meals-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
