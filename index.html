@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MealDB Recipe Explorer</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1> MealDB Recipe Explorer</h1>
+            <p>Discover delicious recipes from around the world</p>
+        </div>
+    </header>
+
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-section">
+                <div class="search-container">
+                    <input type="text" id="search-input" placeholder="Search for meals...">
+                    <button id="search-btn">Search</button>
+                </div>
+                <button id="random-meal-btn" class="btn-primary"> Discover Random Meal</button>
+            </div>
+            
+            <div class="nav-section">
+                <select id="category-filter">
+                    <option value="">All Categories</option>
+                </select>
+                <select id="area-filter">
+                    <option value="">All Areas</option>
+                </select>
+                <input type="text" id="ingredient-input" placeholder="Search by ingredient...">
+                <button id="ingredient-search-btn">Find</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div id="loading" class="loading hidden">
+            <div class="spinner"></div>
+            <p>Loading delicious recipes...</p>
+        </div>
+
+        <div id="error-message" class="error hidden">
+            <p>Oops! Something went wrong. Please try again.</p>
+        </div>
+
+        <section id="featured-section" class="featured-section">
+            <h2>Featured Meals</h2>
+            <div id="featured-meals" class="meals-grid">
+               
+            </div>
+        </section>
+
+        <section id="search-results" class="search-results hidden">
+            <h2 id="results-title">Search Results</h2>
+            <div id="meals-grid" class="meals-grid">
+                
+            </div>
+        </section>
+
+        <section id="meal-detail" class="meal-detail hidden">
+        
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; Powered by TheMealDB API</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/app.js"></script>
+</body>
+</html>
